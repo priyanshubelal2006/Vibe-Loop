@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary: #713BFF;
+  --color-primary-hover: #8659FF;
+  --color-primary-active: #5B21D9;
+  --color-primary-light: #B49AFF;
+
+  /* Backgrounds */
+  --color-background: #0B0B12;
+  --color-surface: #151520;
+  --color-card: #1B1B28;
+  --color-elevated: #232332;
+  --color-surface-hover: #2D2D40;
+  --color-input: #101018;
+
+  /* Borders */
+  --color-border: #292938;
+  --color-border-hover: #44445C;
+  --color-border-focus: #713BFF;
+
+  /* Text */
+  --color-text: #F5F3FF;
+  --color-text-secondary: #A6A3B8;
+  --color-text-muted: #77758A;
+  --color-text-disabled: #555368;
+
+  /* Post interactions */
+  --color-like: #F43F5E;
+  --color-like-hover: #FB7185;
+  --color-reply: #A6A3B8;
+  --color-repost: #10B981;
+  --color-save: #FBBF24;
+
+  /* Status */
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+
+  /* Navigation */
+  --color-nav: #11111A;
+  --color-nav-hover: #202030;
+  --color-nav-active: #292043;
+
+  /* Additional accents */
+  --color-highlight: #C084FC;
+  --color-overlay: #000000;
+
+  /* Typography */
+  --font-sans: "Inter", sans-serif;
+
+  /* Border radius */
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --radius-input: 10px;
+  --radius-modal: 20px;
+}
+
+body {
+  @apply bg-background text-text font-sans;
+}
